@@ -2,66 +2,85 @@
 
 ## Project Overview
 
-This project explores e-commerce business performance through SQL-driven analysis using MySQL.
+This project focuses on analyzing e-commerce business performance using **MySQL and advanced SQL techniques**.
 
-It focuses on translating business questions into analytical queries to evaluate website performance, marketing effectiveness, customer behavior, product performance, and revenue trends.
+The goal is to translate real-world business questions into data-driven insights by analyzing website activity, marketing performance, customer behavior, product sales, and revenue trends.
 
-The analyses aim to demonstrate how SQL can be used to extract meaningful insights from transactional and website activity data and support data-driven business decisions.
+Through structured SQL queries and business-oriented analysis, the project explores key performance indicators (KPIs), identifies growth opportunities, and evaluates business efficiency.
 
 ## Business Areas & Analysis
 
 ### 1. Traffic Source Analysis
-- Traffic source performance
+- Traffic source performance and trends
 - Conversion rates by marketing channel
-- Traffic source trends
-- Marketing bid optimization
-- Campaign and device-level performance
+- Paid search performance
+- Brand vs. non-brand campaign analysis
+- Marketing campaign and device-level performance
+- Traffic source optimization
 
 ### 2. Website Performance
 - Top-performing website pages
-- Landing page analysis
+- Landing page performance analysis
 - Bounce rate calculation
 - Conversion funnel analysis
-- Landing page performance comparisons
+- Landing page A/B testing
+- Website conversion optimization
 
-### 3. Growth & Marketing Analysis
-- Traffic growth trends
-- Brand vs. non-brand campaign performance
-- Device-level traffic analysis
-- Marketing channel comparisons
-- Session-to-order conversion analysis
+### 3. Growth Story – First 8 Months
+- Overall traffic and order growth
+- Quarterly business performance
+- Session-to-order conversion trends
+- Revenue per order and revenue per session
+- Marketing channel growth
+- Business efficiency improvements
 
 ### 4. Channel Portfolio Management
 - Marketing channel performance comparison
-- Channel characteristics
+- Channel contribution to overall revenue
 - Cross-channel bid optimization
-- Channel portfolio trends
-- Direct traffic analysis
+- Channel portfolio analysis
+- Direct traffic performance
 
 ### 5. Business Patterns & Seasonality
-- Seasonal performance analysis
-- Business activity patterns
-- Time-based performance trends
+- Seasonal sales patterns
+- Business activity analysis
+- Monthly and quarterly performance trends
+- Revenue and order trends over time
 
 ### 6. Product Analysis
 - Product-level sales performance
-- Product launch analysis
-- Website navigation and product pathing
-- Product conversion funnels
+- Product launch impact analysis
+- Product page engagement and conversion
+- Product navigation and path analysis
 - Cross-selling opportunities
-- Product portfolio expansion
+- Product portfolio performance
 - Product refund analysis
+
+### 7. User Analysis
+- New vs. returning customer analysis
+- Customer conversion rates
+- Customer purchasing behavior
+- User segmentation
+
+### 8. Overall Growth Analysis
+- Overall business performance
+- Growth trends and business KPIs
+- Revenue and order performance
+- Business growth opportunities
 
 ## SQL Skills & Techniques
 
 - Complex JOIN operations
-- Aggregations and conditional aggregation
+- Self JOIN
+- Aggregate functions and conditional aggregation
 - Subqueries and Common Table Expressions (CTEs)
+- Temporary tables and views
 - CASE statements
 - Window functions
 - Date and time-based analysis
 - Conversion rate and funnel calculations
 - Customer and product segmentation
+- Revenue and margin calculations
 - Business KPI analysis
 
 ## Repository Structure
@@ -73,18 +92,5 @@ sql/
 ├── 03_growth_story_first_8_months/
 ├── 04_channel_portfolio_management/
 ├── 05_business_patterns_and_seasonality/
-└── 06_product_analysis/
-```
-
-## Tools & Technologies
-
-- MySQL
-- SQL
-
-## Project Background
-
-This portfolio project builds on practical exercises from the *Advanced SQL: MySQL for Ecommerce Data Analysis* course. The queries and analyses are organized around business questions and developed to demonstrate practical SQL and analytical problem-solving skills.
-
-## Project Status
-
-Ongoing — analyses are being reviewed and refined to improve query quality, readability, and business relevance.
+├── 06_product_analysis/
+├── 07_user_analysis
